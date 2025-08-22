@@ -39,7 +39,7 @@ public class  HuntParallel {
 			dungeon.setVisited(posRow, posCol, id);
 			steps++;
 			next = dungeon.getNextStepDirection(posRow, posCol);
-			if(DungeonHunter.DEBUG) System.out.println("Shadow "+getID()+" moving  "+next);
+			if(DungeonHunterParallel.DEBUG) System.out.println("Shadow "+getID()+" moving  "+next);
 			switch(next) {
 				case STAY: return power; //found local valley
 				case LEFT:

@@ -33,7 +33,7 @@ class DungeonHunterParallel{
              throw new IllegalArgumentException("Grid size must be greater than 0.");
          }
     	
-    	numSearches = (int) (Double.parseDouble(args[1])*(gateSize*2)*(gateSize*2)*DungeonMap.RESOLUTION);
+    	numSearches = (int) (Double.parseDouble(args[1])*(gateSize*2)*(gateSize*2)*DungeonMapParallel.RESOLUTION);
     	
     	randomSeed=Integer.parseInt( args[2] );
         if (randomSeed < 0) {
