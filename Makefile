@@ -5,7 +5,7 @@ JAVAC=javac
 JAVA=java
 
 # Defining  the source directory 
-SRC=Assignment1
+SRC=.
 
 
 # Listing all the  three PARALLEL Java files here.
